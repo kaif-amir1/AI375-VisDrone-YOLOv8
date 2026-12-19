@@ -1,0 +1,19 @@
+{
+  "hardware": "x86_64",
+  "torch": "2.16.0+cu132",
+  "ultralytics": "8.4.249",
+  "python": "3.13.18",
+  "resolution": 640,
+  "sizes": {
+    "train": 450,
+    "val": 100,
+    "test-dev": 200
+  },
+  "epochs": 10,
+  "batch": 8,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "seed": 2026,
+  "freeze": 10,
+  "profile": "cpu"
+}

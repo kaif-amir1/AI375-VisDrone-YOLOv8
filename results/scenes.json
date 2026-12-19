@@ -1,0 +1,57 @@
+[
+  {
+    "scene": 1,
+    "image": "0000127_01002_d_0000123",
+    "gt": 108,
+    "baseline_matched": 27,
+    "tuned_matched": 47,
+    "baseline_boxes": 35,
+    "tuned_boxes": 70,
+    "baseline_mean_conf": 0.423,
+    "tuned_mean_conf": 0.516
+  },
+  {
+    "scene": 2,
+    "image": "0000087_00299_d_0000002",
+    "gt": 139,
+    "baseline_matched": 14,
+    "tuned_matched": 44,
+    "baseline_boxes": 19,
+    "tuned_boxes": 110,
+    "baseline_mean_conf": 0.453,
+    "tuned_mean_conf": 0.399
+  },
+  {
+    "scene": 3,
+    "image": "0000320_01200_d_0000010",
+    "gt": 76,
+    "baseline_matched": 26,
+    "tuned_matched": 28,
+    "baseline_boxes": 31,
+    "tuned_boxes": 44,
+    "baseline_mean_conf": 0.503,
+    "tuned_mean_conf": 0.464
+  },
+  {
+    "scene": 4,
+    "image": "0000320_00750_d_0000007",
+    "gt": 46,
+    "baseline_matched": 23,
+    "tuned_matched": 27,
+    "baseline_boxes": 33,
+    "tuned_boxes": 52,
+    "baseline_mean_conf": 0.521,
+    "tuned_mean_conf": 0.459
+  },
+  {
+    "scene": 5,
+    "image": "0000073_03155_d_0000004",
+    "gt": 100,
+    "baseline_matched": 20,
+    "tuned_matched": 29,
+    "baseline_boxes": 27,
+    "tuned_boxes": 78,
+    "baseline_mean_conf": 0.439,
+    "tuned_mean_conf": 0.397
+  }
+]

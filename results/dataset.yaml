@@ -1,0 +1,11 @@
+names:
+- person
+- bicycle
+- car
+- motorcycle
+- bus
+- truck
+path: sample
+test: images/test-dev
+train: images/train
+val: images/val

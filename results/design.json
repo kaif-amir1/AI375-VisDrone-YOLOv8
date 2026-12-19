@@ -1,0 +1,34 @@
+{
+  "seed": 2026,
+  "sizes": {
+    "train": 450,
+    "val": 100,
+    "test-dev": 200
+  },
+  "pilot_skip": 150,
+  "names": [
+    "person",
+    "bicycle",
+    "car",
+    "motorcycle",
+    "bus",
+    "truck"
+  ],
+  "visdrone_map": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "10": 3,
+    "9": 4,
+    "6": 5
+  },
+  "coco_map": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "5": 4,
+    "7": 5
+  }
+}
